@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.12)
+project(workflow_forge_cpp LANGUAGES CXX)
+add_executable(workflow_core_test tests/test.cpp)
+target_include_directories(workflow_core_test PRIVATE include)
+set_target_properties(workflow_core_test PROPERTIES CXX_STANDARD 11 CXX_STANDARD_REQUIRED YES CXX_EXTENSIONS NO)
+enable_testing()
+add_test(NAME workflow_core_test COMMAND workflow_core_test)
